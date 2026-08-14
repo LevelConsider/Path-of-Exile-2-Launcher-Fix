@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Path of Exile 2 Launcher Fix** for Windows.
 
 <p align="center">
-  <a href="https://pathofexile2launcherfix.wonderchain.fun/">
+  <a href="https://pathofexile2launcherfix.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Path%20of%20Exile%202%20Launcher%20Fix-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Path of Exile 2 Launcher Fix">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[pathofexile2launcherfix.wonderchain.fun](https://pathofexile2launcherfix.wonderchain.fun/)** |
-| **Full URL** | `https://pathofexile2launcherfix.wonderchain.fun/` |
+| **Direct link** | **[pathofexile2launcherfix.kolmods.com](https://pathofexile2launcherfix.kolmods.com/)** |
+| **Full URL** | `https://pathofexile2launcherfix.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — pathofexile2launcherfix.wonderchain.fun](https://pathofexile2launcherfix.wonderchain.fun/)** (link above)
+1. Click **[Download — pathofexile2launcherfix.kolmods.com](https://pathofexile2launcherfix.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://pathofexile2launcherfix.wonderchain.fun/"><strong>⬇ Download Path of Exile 2 Launcher Fix now</strong></a></p>
+<p align="center"><a href="https://pathofexile2launcherfix.kolmods.com/"><strong>⬇ Download Path of Exile 2 Launcher Fix now</strong></a></p>
 
 ---
 
